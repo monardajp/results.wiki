@@ -206,6 +206,8 @@ ICD11に載ることをもって疾病として適用してしまおうとする
 
 ## こども庁
 
+[【第442回】保存版！こども庁の不安・疑問、全て山田太郎が答えます！　＃こども庁 \- YouTube](https://www.youtube.com/watch?v=5UKC9IWhNRc)
+
 ### 児童手当特例給付廃止
 
 [《Law92》児童手当特例給付廃止、子育て世帯約100万世帯が犠牲に⁉️ \- YouTube](https://www.youtube.com/watch?v=sMd-iCJIyKY)
